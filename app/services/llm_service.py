@@ -44,7 +44,7 @@ class LLMService:
             return ChatOpenAI(
             base_url="https://openrouter.ai/api/v1",
             api_key=settings.DEEPSEEK_API_KEY,
-            model="deepseek/deepseek-r1:free",
+            model="deepseek/deepseek-v3.2",
             temperature=0,
             max_tokens=settings.MAX_RESPONSE_TOKENS,
             default_headers={

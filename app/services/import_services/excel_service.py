@@ -395,7 +395,7 @@ class DynamicExcelService:
                     except Exception as chart_error:
                         logger.error(f"Chart generation failed: {str(chart_error)}")
                         # Create fallback chart config
-                        chart_config = self._create_fallback_config(
+                        chart_config = self.llm_service._create_fallback_config(
                             data=data,
                             user_prompt=chart_prompt or "Data visualization",
                             color_scheme=color_scheme,
